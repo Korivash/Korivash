@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://korivash.com"><img src="assets/hero.svg" width="100%" alt="Korivash, self-taught systems developer. Coding since 2016. Discord bots, browser games and WoW addons." /></a>
+<a href="https://korivash.com"><img src="assets/hero.svg" width="100%" alt="Korivash, self-taught systems developer. Coding since 2016." /></a>
 
 <a href="https://korivash.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Miko+Radio+on+%7E20%2C000+Discord+servers;10+WoW+addons+on+CurseForge;Miko+Rhythm+on+Steam;I+host+browser+games+like+Ridge+of+Fate;Korivash+Station%2C+my+AI+agent+crew;I+self-host+on+one+Windows+VPS" alt="Miko Radio on ~20,000 Discord servers. 10 WoW addons on CurseForge. Miko Rhythm on Steam. I host browser games like Ridge of Fate. Korivash Station, my AI agent crew. I self-host on one Windows VPS." /></a>
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 1080 344" role="img" aria-labelledby="title desc">
   <title id="title">Korivash, self-taught systems developer.</title>
-  <desc id="desc">Coding since 2016. Discord bots, browser games and WoW addons.</desc>
+  <desc id="desc">Coding since 2016.</desc>
   <defs>
     <clipPath id="card"><rect width="1080" height="344" rx="22"/></clipPath>
     <radialGradient id="sky" gradientUnits="userSpaceOnUse" cx="815" cy="224" r="378">
@@ -155,7 +155,6 @@
     <text class="since" x="124" y="66" fill="#38bdf8" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="28" letter-spacing="2.4">CODING SINCE 2016</text>
     <text x="50" y="191" fill="#f3f8ff" font-weight="bold" font-size="130" letter-spacing="-5" textLength="486" lengthAdjust="spacingAndGlyphs">Korivash</text>
     <text class="role" x="59" y="246" fill="#dae8f6" font-size="38" font-weight="500" textLength="522" lengthAdjust="spacingAndGlyphs">Self-taught systems developer</text>
-    <text class="projects" x="60" y="296" fill="#a6c2d9" font-size="30" textLength="580" lengthAdjust="spacingAndGlyphs">Discord bots<tspan fill="#38bdf8"> · </tspan>Browser games<tspan fill="#38bdf8"> · </tspan>WoW addons</text>
   </g>
   <rect x="1" y="1" width="1078" height="342" rx="21" fill="none" stroke="#24415b" stroke-width="2"/>
 </svg>
