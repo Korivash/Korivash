@@ -16,15 +16,21 @@
 
 ## `$ status --live`
 
-<sub>Every 10 minutes, a zero-dependency Node script on my VPS pulls data from my bot clusters, uptime monitors, CurseForge, GitHub and Spotify. It renders these SVGs and swaps them in atomically. If a source goes down, its card keeps the last good values.</sub>
+<sub>Every 10 minutes, a zero-dependency Node script on my VPS pulls data from my bot clusters, uptime monitors, game sites, CurseForge, GitHub and Spotify. It renders these SVGs and swaps them in atomically. If a source goes down, its card keeps the last good values.</sub>
 
 <div align="center">
 
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
-<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg" width="49%" alt="Service status grid for every public service" /></a>
 <a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
+
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
+<a href="https://play.ridgeoffate.com"><img src="https://korivash.com/readme/games.svg" width="49%" alt="Games I host: Ridge of Fate, Kitty's Beachball Fantasy and Mochi's Petal Blade, with live status" /></a>
+
 <a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
+<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
+
+<a href="https://store.steampowered.com/app/5450190/"><img src="https://korivash.com/readme/rhythm.svg" width="49%" alt="Miko Rhythm on Steam: 56 songs, 224 charts and 40 achievements" /></a>
+<a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
 
