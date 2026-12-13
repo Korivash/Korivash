@@ -20,17 +20,17 @@
 
 <div align="center">
 
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
-<a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=2" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
+<a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
 
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
-<a href="https://play.ridgeoffate.com"><img src="https://korivash.com/readme/games.svg" width="49%" alt="Games I host: Ridge of Fate, Kitty's Beachball Fantasy and Mochi's Petal Blade, with live status" /></a>
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=2" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
+<a href="https://play.ridgeoffate.com"><img src="https://korivash.com/readme/games.svg?v=2" width="49%" alt="Games I host: Ridge of Fate, Kitty's Beachball Fantasy and Mochi's Petal Blade, with live status" /></a>
 
-<a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
-<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
+<a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
+<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
-<a href="https://store.steampowered.com/app/5450190/"><img src="https://korivash.com/readme/rhythm.svg" width="49%" alt="Miko Rhythm on Steam: 56 songs, 224 charts and 40 achievements" /></a>
-<a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
+<a href="https://store.steampowered.com/app/5450190/"><img src="https://korivash.com/readme/rhythm.svg?v=2" width="49%" alt="Miko Rhythm on Steam: 56 songs, 224 charts and 40 achievements" /></a>
+<a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg?v=2" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
 
@@ -44,7 +44,7 @@ I serve all three browser games from the same VPS.
 |---|---|
 | [**Ridge of Fate**](https://play.ridgeoffate.com) | An Unreal Engine action game with mechs and dragons, running on WebGPU. The **v0.4.0 “Missions”** public playtest is live. Our Discord community has its own bot, **ION**. PvP duels with a server referee are in development. |
 | [**Kitty's Beachball Fantasy**](https://kittysbeachballfantasy.com) | A 3D beach brawler I built with KittyVenom using Three.js. |
-| [**Mochi's Petal Blade**](https://game.cutecatgirl.com) | A cute 3D action game I made for KittyVenom. You play as a cat girl with a pink magic sword. |
+| [**Mochi's Petal Blade**](https://game.cutecatgirl.com) | KittyVenom's cute 3D action game: a cat girl with a pink magic sword. Hosted on my VPS. |
 
 I also built [**Miko Rhythm**](#miko-rhythm), a four-lane rhythm game on Steam.
 
