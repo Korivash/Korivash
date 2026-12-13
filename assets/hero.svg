@@ -1,66 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t">
-<title id="t">Korivash: self-taught systems developer. One VPS running Discord bots, WoW addons, web apps, games and an AI agent crew.</title>
-<defs>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b2431" stroke-width="1"/></pattern>
-  <radialGradient id="vignette" cx="70%" cy="50%" r="75%"><stop offset="0" stop-color="#070a0f" stop-opacity="0"/><stop offset="1" stop-color="#070a0f" stop-opacity=".95"/></radialGradient>
-  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
-  <radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#38bdf8" stop-opacity=".45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 1080 344" role="img" aria-labelledby="title desc">
+  <title id="title">Korivash, self-taught systems developer.</title>
+  <desc id="desc">Coding since 2016. Discord bots, browser games and WoW addons.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1080" height="344" rx="22"/></clipPath>
+    <radialGradient id="sky" gradientUnits="userSpaceOnUse" cx="815" cy="224" r="378">
+      <stop stop-color="#38bdf8"/>
+      <stop offset=".35" stop-color="#145484"/>
+      <stop offset=".68" stop-color="#102b47"/>
+      <stop offset="1" stop-color="#0c1118"/>
+    </radialGradient>
+    <linearGradient id="shade" x1=".74" x2="1">
+      <stop stop-color="#0c1118"/>
+      <stop offset=".35" stop-color="#0c1118" stop-opacity=".77"/>
+      <stop offset="1" stop-color="#0c1118" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#78e7ff" stop-opacity=".72"/>
+      <stop offset=".56" stop-color="#3bbfff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#f0fcff"/>
+      <stop offset=".48" stop-color="#a0eaff"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#207bb3"/>
+      <stop offset="1" stop-color="#0d2744"/>
+    </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#bdefff"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0-7 1.3-1.4 6 0 1.3 1.4 0 7-1.3 1.4-6 0-1.3-1.4Z"/>
+    <path id="fir" d="M0-64-5-44-2-46-9-32-4-34-12-19-5-22-15-6-2-10-2 0H2V-10L14-6 6-21 12-19 4-35 9-32 2-46 5-44Z"/>
+    <g id="grove">
+      <use href="#fir" transform="translate(0 2) scale(.62)"/>
+      <use href="#fir" x="15"/>
+      <use href="#fir" transform="translate(31 4) scale(.76)"/>
+      <use href="#fir" transform="translate(42 5) scale(.48)"/>
+    </g>
+    <style>
+      @media (max-width: 600px) {
+        .since { font-size: 34px; letter-spacing: 1.8px; }
+        .role { font-size: 41px; }
+        .projects { font-size: 36px; font-weight: 500; fill: #bcd1e3; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: broadcast 4s ease-in-out infinite; }
+        .outer { animation-delay: .45s; }
+        @keyframes broadcast { 0%, 75%, 100% { opacity: .36 } 35% { opacity: 1 } }
+      }
+    </style>
+  </defs>
 
-<rect width="1280" height="320" rx="12" fill="#070a0f"/>
-<rect width="1280" height="320" rx="12" fill="url(#grid)" opacity=".7"/>
-<rect width="1280" height="320" rx="12" fill="url(#vignette)"/>
-<rect x=".5" y=".5" width="1279" height="319" rx="12" fill="none" stroke="#1b2431"/>
-<path d="M12 .5H1268" stroke="url(#brand)" stroke-width="2"/>
+  <g clip-path="url(#card)">
+    <rect width="1080" height="344" fill="#0c1118"/>
+    <rect width="1080" height="344" fill="url(#sky)"/>
 
-<!-- left: identity -->
-<g font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace">
-  <text x="64" y="92" font-size="14" fill="#566173">~/korivash $ <tspan fill="#8b98a9">whoami</tspan></text>
-  <text x="62" y="160" font-size="66" font-weight="800" fill="#e6edf3" letter-spacing="2">KORIVASH</text>
-  <rect x="64" y="176" width="140" height="3" fill="url(#brand)"/>
-  <text x="64" y="214" font-size="17" fill="#8b98a9">self-taught systems developer · shipping since 2016</text>
-  <text x="64" y="244" font-size="17" fill="#8b98a9">I write it, deploy it and keep it running.</text>
-  <text x="64" y="282" font-size="13" fill="#566173">TypeScript · Lua · Python · Node · MariaDB · Windows Server<tspan fill="#38bdf8"> ▍<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
-</g>
+    <!-- Night sky and moon -->
+    <g fill="#bdefff">
+      <use href="#star" x="674" y="81"/>
+      <use href="#star" x="879" y="42"/>
+      <use href="#star" transform="translate(1024 106) scale(.7)"/>
+      <use href="#star" transform="translate(589 127) scale(.72)"/>
+      <path d="M565 53h3v3h-3zM612 85h2v2h-2zM647 28h2v2h-2zM697 109h2v2h-2zM754 78h3v3h-3zM821 38h2v2h-2zM915 101h3v3h-3zM1003 28h2v2h-2zM1054 69h2v2h-2z"/>
+      <path opacity=".55" d="M532 27h2v2h-2zM576 91h2v2h-2zM603 35h2v2h-2zM633 146h2v2h-2zM663 57h2v2h-2zM705 23h3v3h-3zM721 81h2v2h-2zM769 45h2v2h-2zM842 62h2v2h-2zM889 81h2v2h-2zM918 26h2v2h-2zM1006 84h2v2h-2zM1038 42h3v3h-3zM1062 131h2v2h-2z"/>
+    </g>
+    <path d="M709 61 793 19 712 63Z" fill="url(#trail)"/>
+    <circle cx="711" cy="62" r="2" fill="#ecfbff"/>
+    <circle cx="805" cy="157" r="157" fill="url(#halo)"/>
+    <circle cx="805" cy="157" r="76" fill="url(#moon)"/>
+    <g fill="#479dd0" opacity=".52">
+      <path d="M689 135h25l9-4h22l8 4h28l-11 3H702ZM703 144h51l-7 2h-31Z"/>
+      <path d="M828 121h31l12-6h16l6 3h23l16 5H839ZM853 129h47l-5 2h-38Z"/>
+      <path d="M823 171h34l8-5h31l14 7h-75ZM680 177h115l-21 4h-86Z"/>
+    </g>
+    <!-- Mountain passes and the far shore -->
+    <path fill="#348ec0" d="M565 249 703 168 729 183 761 153 771 164 777 165 811 203 827 193 842 180 851 183 895 144 943 204 1058 252V268H565Z"/>
+    <path fill="#62c4eb" d="M727 186 761 153 752 173 739 178 731 192ZM813 205 842 180 832 200ZM851 184 895 144 878 177 867 181 852 197Z"/>
+    <path fill="#195782" d="M517 216 586 175 606 181 638 155 650 158 678 133 696 156 706 158 730 186 743 182 769 204 778 201 816 228 837 221 890 165 903 172 924 143 984 190 1080 114V266H517Z"/>
+    <path fill="#2787b6" d="M678 133 696 156 706 158 730 186 710 177 712 187 700 172 695 173ZM738 194 743 182 769 204 758 200 754 202ZM816 239 837 221 890 165 875 191 865 196 866 200 842 220 841 225ZM901 175 924 143 912 172Z"/>
+    <path fill="#123859" d="M466 241 559 214 607 183 617 189 642 170 668 192 679 189 713 213 737 218 764 235 792 240 814 253 842 236 861 213 875 209 900 187 912 198 968 167 1080 188V270H466Z"/>
+    <path fill="#15527a" d="M642 170 668 192 679 189 713 213 677 202 672 210 658 192ZM814 253 842 236 861 213 866 215 845 243 813 261Z"/>
+    <path fill="#0c233b" d="M487 285V177L581 198 645 220 681 226 718 244 745 248 770 258 810 265 893 236 926 280Z"/>
+    <g fill="#0c233b">
+      <use href="#grove" transform="translate(600 213) scale(.68)"/>
+      <use href="#grove" transform="translate(628 222) scale(.54)"/>
+      <use href="#grove" transform="translate(651 227) scale(.4)"/>
+      <use href="#grove" transform="translate(669 231) scale(.47)"/>
+      <use href="#grove" transform="translate(691 238) scale(.26)"/>
+      <use href="#grove" transform="translate(702 244) scale(.3)"/>
+      <use href="#grove" transform="translate(717 248) scale(.21)"/>
+      <use href="#grove" transform="translate(727 250) scale(.24)"/>
+      <use href="#grove" transform="translate(739 254) scale(.18)"/>
+      <use href="#grove" transform="translate(747 257) scale(.15)"/>
+    </g>
 
-<!-- right: system map -->
-<g font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5">
-  <!-- links -->
-  <g stroke="#2a3646" stroke-width="1.3" fill="none">
-    <path id="l1" d="M940 160 L800 78"/>
-    <path id="l2" d="M940 160 L1080 78"/>
-    <path id="l3" d="M940 160 L780 160"/>
-    <path id="l4" d="M940 160 L1100 160"/>
-    <path id="l5" d="M940 160 L800 242"/>
-    <path id="l6" d="M940 160 L1080 242"/>
+    <!-- Moonlight on the water -->
+    <path d="M510 264H980V344H510Z" fill="url(#lake)"/>
+    <path fill="#38bdf8" d="M742 264h132l-34 3h-70ZM716 276h92l-10 2h-67ZM759 283h96l-12 2h-74ZM724 294h59l-8 2h-43ZM796 306h65l-9 3h-45ZM769 321h37l-6 2h-34Z"/>
+    <path fill="#98e6ff" d="M780 266h54l-7 2h-47ZM792 271h53l-11 2h-43ZM768 276h53l-7 2h-56ZM784 282h46l-4 2h-49ZM800 290h46l-10 2h-30ZM765 297h40l-8 2h-41ZM786 303h40l-6 2h-40Z"/>
+    <path fill="#0d2944" d="M558 269h186l-18 3H558ZM618 283h94l-12 3h-82ZM672 301h70l-15 2h-55ZM780 311h49l-4 3h-58ZM762 332h67l-12 3h-58Z"/>
+    <g fill="#091927">
+      <path d="M480 207 609 234 646 246 662 258 714 273 655 275 687 284 680 288 746 306 712 310 784 344H480Z"/>
+      <use href="#grove" transform="translate(566 228) scale(1.15)"/>
+      <use href="#grove" transform="translate(615 244) scale(.62)"/>
+      <use href="#grove" transform="translate(637 256) scale(.49)"/>
+      <use href="#grove" transform="translate(598 276) scale(1.7)"/>
+      <use href="#grove" transform="translate(666 296) scale(.77)"/>
+      <use href="#grove" transform="translate(709 333) scale(.91)"/>
+    </g>
+
+    <!-- Radio mast -->
+    <g transform="translate(961 53)">
+      <circle r="35" fill="url(#halo)"/>
+      <g fill="none" stroke="#081725" stroke-linejoin="round">
+        <path stroke-width="1.6" d="M0 35-64 174M0 35 63 174"/>
+        <path stroke-width="5" d="M-24 168-4 36H4L24 168M0 36V2"/>
+        <path stroke-width="3" d="M-5 48 8 66H-8L12 91H-12L16 121H-16L22 157M5 48-8 66 12 91-16 121 16 121-22 157"/>
+        <path stroke-width="6" d="M-13 36H13M-17 91H17"/>
+      </g>
+      <path stroke="#74dcff" fill="none" stroke-width="2" d="M-2 20V4M-13 33H7M-7 39-14 88M-17 88H4M-16 95-23 141"/>
+      <path stroke="#38bdf8" stroke-width="5" d="M-11 22V33M11 22V33M-16 73V88M16 73V88"/>
+      <g stroke="#69daff" stroke-width="3.5" fill="none" stroke-linecap="round">
+        <path class="signal" d="M-12-12Q-23 0-12 12M12-12Q23 0 12 12"/>
+        <path class="signal outer" d="M-22-21Q-41 0-22 21M22-21Q41 0 22 21"/>
+      </g>
+      <circle r="6" fill="#38bdf8"/>
+      <circle r="3.5" fill="#e6fcff"/>
+    </g>
+
+    <!-- Station and near cliff -->
+    <g fill="#081421">
+      <use href="#grove" transform="translate(996 227) scale(1.18)"/>
+      <use href="#grove" transform="translate(1023 212) scale(1.78)"/>
+      <use href="#fir" transform="translate(1075 201) scale(1.94)"/>
+      <use href="#grove" transform="translate(875 241) scale(.76)"/>
+      <path d="M908 230V199H901L927 177H959L975 193H996V216H1017L1080 185V344H791L818 326 816 314 848 292 844 276 865 266 869 245 889 239 895 230Z"/>
+    </g>
+    <path fill="#174266" d="M907 199 927 181 946 199V229H907ZM927 181H958L971 194H942Z"/>
+    <path fill="#091723" d="M915 228V205H939V228ZM954 229V201H978V229Z"/>
+    <path fill="none" stroke="#67d7ff" stroke-width="2.5" d="M901 199 927 177H959M944 193H997M908 199V229M866 266 870 245 889 239 895 230H948"/>
+    <path fill="#ffcf84" d="M918 208h8v12h-8ZM929 208h7v12h-7ZM954 201h10v8h-10ZM967 201h10v8h-10Z"/>
+    <path fill="#144065" d="M869 246 906 238 892 248 878 251 865 277ZM822 314 855 292 867 271 906 262 877 278 853 320 855 305ZM844 276 864 267 849 286ZM791 344 819 326 828 325 817 344Z"/>
+    <path fill="#0e253d" d="M917 252 984 240 958 253 929 257 897 286 887 283ZM872 344 893 301 933 280 922 303 910 306 899 331ZM979 298 1024 256 986 310 958 321Z"/>
+    <use href="#grove" fill="#060f1a" transform="translate(982 320) scale(2.35)"/>
+    <rect width="688" height="344" fill="url(#shade)"/>
   </g>
-  <!-- packets -->
-  <g fill="#38bdf8" filter="url(#glow)">
-    <circle r="3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
-    <circle r="3" fill="#2dd4bf"><animateMotion dur="2.9s" begin=".4s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
-    <circle r="3" fill="#818cf8"><animateMotion dur="2.1s" begin=".9s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
-    <circle r="3"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
-    <circle r="3" fill="#2dd4bf"><animateMotion dur="3.1s" begin=".2s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
-    <circle r="3" fill="#818cf8"><animateMotion dur="2.3s" begin="1.6s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
+
+  <!-- Identity -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <path d="M62 45 76 57 62 69M85 69H104" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="since" x="124" y="66" fill="#38bdf8" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="28" letter-spacing="2.4">CODING SINCE 2016</text>
+    <text x="50" y="191" fill="#f3f8ff" font-weight="bold" font-size="130" letter-spacing="-5" textLength="486" lengthAdjust="spacingAndGlyphs">Korivash</text>
+    <text class="role" x="59" y="246" fill="#dae8f6" font-size="38" font-weight="500" textLength="522" lengthAdjust="spacingAndGlyphs">Self-taught systems developer</text>
+    <text class="projects" x="60" y="296" fill="#a6c2d9" font-size="30" textLength="580" lengthAdjust="spacingAndGlyphs">Discord bots<tspan fill="#38bdf8"> · </tspan>Browser games<tspan fill="#38bdf8"> · </tspan>WoW addons</text>
   </g>
-  <!-- core -->
-  <circle cx="940" cy="160" r="58" fill="url(#core)"/>
-  <circle cx="940" cy="160" r="34" fill="#0c1118" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="940" cy="160" r="34" fill="none" stroke="#38bdf8" stroke-opacity=".5"><animate attributeName="r" values="34;54" dur="2.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0" dur="2.6s" repeatCount="indefinite"/></circle>
-  <text x="940" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#e6edf3" letter-spacing="1">ONE</text>
-  <text x="940" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1">VPS</text>
-  <!-- nodes -->
-  <g>
-    <rect x="712" y="62" width="128" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="726" cy="77" r="4" fill="#34d399"/><text x="736" y="81" fill="#e6edf3">Discord bots</text>
-    <rect x="1040" y="62" width="128" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="1054" cy="77" r="4" fill="#34d399"/><text x="1064" y="81" fill="#e6edf3">WoW addons</text>
-    <rect x="680" y="145" width="110" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="694" cy="160" r="4" fill="#34d399"/><text x="704" y="164" fill="#e6edf3">Web apps</text>
-    <rect x="1090" y="145" width="118" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="1104" cy="160" r="4" fill="#34d399"/><text x="1114" y="164" fill="#e6edf3">AI agent crew</text>
-    <rect x="712" y="227" width="128" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="726" cy="242" r="4" fill="#34d399"/><text x="736" y="246" fill="#e6edf3">Games (Steam)</text>
-    <rect x="1040" y="227" width="138" height="30" rx="6" fill="#0c1118" stroke="#2a3646"/><circle cx="1054" cy="242" r="4" fill="#34d399"/><text x="1064" y="246" fill="#e6edf3">Render pipeline</text>
-  </g>
-  <g fill="#34d399">
-    <animate attributeName="opacity" values="1;.4;1" dur="2.2s" repeatCount="indefinite"/>
-  </g>
-</g>
+  <rect x="1" y="1" width="1078" height="342" rx="21" fill="none" stroke="#24415b" stroke-width="2"/>
 </svg>

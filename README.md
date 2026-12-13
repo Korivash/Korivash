@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://korivash.com"><img src="assets/hero.svg" width="100%" alt="Korivash: self-taught systems developer, shipping since 2016. One VPS running Discord bots, WoW addons, web apps, games, an AI agent crew and a render pipeline." /></a>
+<a href="https://korivash.com"><img src="assets/hero.svg" width="100%" alt="Korivash, self-taught systems developer. Coding since 2016. Discord bots, browser games and WoW addons." /></a>
 
-<a href="https://korivash.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=20%2C000%2B+Discord+servers+on+a+Lavalink+client+I+wrote;10+WoW+addons+%E2%80%A2+10K%2B+CurseForge+downloads;A+rhythm+game+shipping+on+Steam;An+AI+agent+crew+that+builds%2C+reviews+and+deploys;All+self-hosted+on+one+Windows+VPS" alt="20,000+ Discord servers on a Lavalink client I wrote. 10 WoW addons, 10K+ CurseForge downloads. A rhythm game shipping on Steam. An AI agent crew that builds, reviews and deploys. All self-hosted on one Windows VPS." /></a>
+<a href="https://korivash.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Miko+Radio+on+%7E20%2C000+Discord+servers;10+WoW+addons+on+CurseForge;Miko+Rhythm+on+Steam;I+host+browser+games+like+Ridge+of+Fate;Korivash+Station%2C+my+AI+agent+crew;I+self-host+on+one+Windows+VPS" alt="Miko Radio on ~20,000 Discord servers. 10 WoW addons on CurseForge. Miko Rhythm on Steam. I host browser games like Ridge of Fate. Korivash Station, my AI agent crew. I self-host on one Windows VPS." /></a>
 
 [![korivash.com](https://img.shields.io/badge/korivash.com-0c1118?style=flat-square&logo=googlechrome&logoColor=38bdf8)](https://korivash.com)
 [![Discord](https://img.shields.io/badge/Korivash_HQ-0c1118?style=flat-square&logo=discord&logoColor=818cf8)](https://discord.gg/YxFRuEPSxZ)
@@ -16,7 +16,7 @@
 
 ## `$ status --live`
 
-<sub>None of these are stock widgets. A zero-dependency Node script on my VPS pulls the production APIs (bot clusters, uptime monitors, CurseForge, GitHub, Spotify) every 10 minutes and renders animated SVGs. Writes are atomic, and when a source is down the card keeps its last good values instead of going blank.</sub>
+<sub>Every 10 minutes, a zero-dependency Node script on my VPS pulls data from my bot clusters, uptime monitors, CurseForge, GitHub and Spotify. It renders these SVGs and swaps them in atomically. If a source goes down, its card keeps the last good values.</sub>
 
 <div align="center">
 
@@ -30,13 +30,25 @@
 
 ## `$ ls ~/systems`
 
+### 🌐 Games I host
+
+I serve all three browser games from the same VPS.
+
+| Play in your browser | About the game |
+|---|---|
+| [**Ridge of Fate**](https://play.ridgeoffate.com) | An Unreal Engine action game with mechs and dragons, running on WebGPU. The **v0.4.0 “Missions”** public playtest is live. Our Discord community has its own bot, **ION**. PvP duels with a server referee are in development. |
+| [**Kitty's Beachball Fantasy**](https://kittysbeachballfantasy.com) | A 3D beach brawler I built with KittyVenom using Three.js. |
+| [**Mochi's Petal Blade**](https://game.cutecatgirl.com) | A cute 3D action game I made for KittyVenom. You play as a cat girl with a pink magic sword. |
+
+I also built [**Miko Rhythm**](#miko-rhythm), a four-lane rhythm game on Steam.
+
 ### 🎧 Miko Radio · distributed Discord music bot
 
-**20,000+ servers · 10 shard clusters · 1M+ users.** Free for everyone, premium only lifts limits. [mikoradio.com](https://www.mikoradio.com/) · [status](https://mikoradio.com/status) · [add to Discord](https://discord.com/application-directory/1176036435523022969)
+**~20,000 servers · 4 shard clusters · 24 shards · 1M+ users.** Free to use. Premium lifts limits. [mikoradio.com](https://www.mikoradio.com/) · [status](https://mikoradio.com/status) · [add to Discord](https://discord.com/application-directory/1176036435523022969)
 
-- **Own audio stack.** `@mikoradio/miko` is a TypeScript package I wrote to replace the off-the-shelf client: a Lavalink v4 REST + WebSocket client, guild players with queue/filters/voice-state handling, a module kit with dependency-ordered lifecycles, and a cluster planner that routes guilds by Discord snowflake.
-- **Sharded runtime.** About 2,000 guilds per cluster. Every cluster reports a heartbeat (guilds, players, heap, memory level), and the health endpoint rolls them up into the public status page.
-- **Data.** MariaDB with 1.4M+ rows: playlists, premium, per-server settings, Last.fm scrobbling. 3.8M+ tracks played.
+- **Audio stack.** I wrote `@mikoradio/miko`, a TypeScript client for Lavalink v4 over REST and WebSockets. It manages queues, filters and voice state per guild, starts modules in dependency order and routes guilds to clusters by Discord snowflake.
+- **Sharded runtime.** Each cluster sends a heartbeat with its guild count, active players, heap usage and memory level. The health endpoint combines those reports for the public status page.
+- **Data.** MariaDB holds 1.4M+ rows across playlists, premium, per-server settings and Last.fm scrobbling. Miko has played 3.8M+ tracks.
 
 <details>
 <summary><b>Example: the search normalizer</b> (Lavalink load responses in, typed results out)</summary>
@@ -73,11 +85,13 @@ export function normalizeSearch(raw, options) {
 - **Built against the real API.** A sparse clone of Blizzard's UI source for the Forever branch is the reference. A custom checker validates every `C_` namespace call in my addons against the Forever API docs before a build ships, next to a luacheck pass.
 - **Release pipeline.** One script packages the zip (TOC per flavor, license, changelog), uploads it through the CurseForge API with the right game versions, then a Discord bot posts the release notes. A download monitor polls every 15 minutes and feeds the card above.
 
+<a name="miko-rhythm"></a>
+
 ### 🎮 Miko Rhythm · four-lane rhythm game on Steam
 
 <a href="https://store.steampowered.com/app/5450190/"><img src="assets/miko-rhythm-gameplay.webp" width="42%" align="right" alt="Miko Rhythm gameplay: the 3D note highway mid-combo" /></a>
 
-**Electron + Three.js, 56 songs, 224 charts.** [Steam page](https://store.steampowered.com/app/5450190/)
+**Electron + Three.js, 56 songs, 224 charts.** [**On Steam**](https://store.steampowered.com/app/5450190/)
 
 - **Charts from audio.** Beat tracking turns each song into four difficulty charts. A timing gate rejects any chart whose notes drift more than 15 ms off the beat grid.
 - **Feel.** Audio latency calibration and Auto-Sync, keyboard, controller or dance pad, Practice Mode, a Daily Challenge and a built-in chart editor.
@@ -87,15 +101,15 @@ export function normalizeSearch(raw, options) {
 
 ### 🛰️ Korivash Station · AI agent crew
 
-A lead agent (Claude) plans, reviews and deploys. Codex builds and reviews, Gemini does research and art. Each agent has a `soul.md` (who it is), `memory.md` (what it learned), `task.md` (what it is doing) and `permissions.md` (what it may touch). I talk to the crew from my phone through a Discord relay. A private web hub draws the crew as a pixel-art town where every agent walks to the building for the job it is on. Public console: [agent-console-public](https://github.com/Korivash/agent-console-public).
+Claude plans, reviews and deploys. Codex builds and reviews. Gemini handles research and art. Each agent has a `soul.md` (who it is), `memory.md` (what it learned), `task.md` (what it is doing) and `permissions.md` (what it may touch).
+
+I talk to the crew from my phone through a Discord relay. In my private web hub, each agent walks through a pixel-art town to the building for its current job. [Public agent console](https://github.com/Korivash/agent-console-public)
 
 ### 🧰 More
 
 | | Project | Notes |
 |---|---|---|
 | 🗺️ | **RouteTimecard** | Route and timecard app for lawn-care crews: route days, pay periods, invoices, QuickBooks export, offline route mode. Node + MariaDB, 130+ test files. Private beta at [routetimecard.com](https://routetimecard.com/) |
-| 🎬 | **Render pipeline** | *Just Helping!* animated Shorts, rendered from code (HTML/Blender to ffmpeg), two a day, auto-archived to GitHub releases. [YouTube](https://www.youtube.com/@Korivash) |
-| 📺 | **Twitch tools** | [ChatSkins](https://github.com/Korivash/chatskins): game-style chat overlays for OBS. **Wheel & Reel**: donation-triggered wheel and slots (StreamElements + bits + chat, Helix, MariaDB leaderboard) |
 | 🧱 | **Game server tooling** | [FiveM error logs](https://github.com/Korivash/FiveM-Error-Logs), [MySQL autobackup](https://github.com/Korivash/mySQL-Autobackup-script), [AutoGitPull](https://github.com/Korivash/AutoGitPull), Palworld DDoS monitoring and Discord bridges |
 
 ## `$ cat infra.md`
@@ -113,7 +127,7 @@ flowchart LR
         DB[("MariaDB")]
         Agents["Agent crew<br/>Claude · Codex · Gemini"]
     end
-    PM2 --> Miko["Miko Radio<br/>10 clusters"]
+    PM2 --> Miko["Miko Radio<br/>4 shard clusters · 24 shards"]
     Miko <--> LL["Lavalink node"]
     Web --> DB
     Miko --> DB
@@ -156,7 +170,7 @@ await fs.rename(tmp, path.join(OUT, name));
 |---|---|
 | **Bots** | TypeScript, Discord.js, Lavalink v4, sharding + clusters, MariaDB, Redis |
 | **Web** | Node.js, Express, Next.js, React, Stripe, IIS + ARR, Cloudflare |
-| **Games** | Three.js, Electron, Steamworks, beat tracking, Web Audio |
+| **Games** | Unreal Engine, WebGPU, Three.js, Electron, Steamworks, beat tracking, Web Audio |
 | **Addons** | Lua, Blizzard UI source, luacheck, CurseForge API |
 | **Ops** | Windows Server, pm2, scheduled tasks, Playwright visual checks, ffmpeg |
 | **AI crew** | Claude Code, Codex, Gemini CLI, shared memory files, permission scopes |
@@ -168,9 +182,9 @@ await fs.rename(tmp, path.join(OUT, name));
 2020  FiveM servers: error logging, auto-updaters, backups, Discord webhooks
 2022  all-in on TypeScript + Discord.js: sharded bots, dashboards, Twitch EventSub
 2023  Miko Radio launches: Lavalink voice cluster, web dashboard, 24/7 radio
-2024  Miko passes 10K servers on 10 clusters, public status page, premium tiers
-2025  Twitch games and OBS overlays, AI in the build loop, Miko Rhythm begins
-2026  own Lavalink client, 20K servers, 10 WoW addons, AI crew runs the VPS, Steam
+2024  Miko passes 10K servers, public status page, premium tiers
+2025  AI in the build loop, Miko Rhythm begins
+2026  own Lavalink client, ~20K servers, 10 WoW addons, AI crew on the VPS, Miko Rhythm on Steam
 ```
 
 ## `$ gh stats`
@@ -191,6 +205,6 @@ await fs.rename(tmp, path.join(OUT, name));
 
 <div align="center">
 
-<sub>Everything above runs on one VPS I pay for. If something I built helps you: [Ko-fi](https://ko-fi.com/korivash) · [korivash.com/donate](https://korivash.com/donate)</sub>
+<sub>I run my bots, sites and browser games on one VPS. You can help cover the bill on [Ko-fi](https://ko-fi.com/korivash) or [korivash.com/donate](https://korivash.com/donate).</sub>
 
 </div>
