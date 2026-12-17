@@ -8,7 +8,7 @@
 [![Discord](https://img.shields.io/badge/Korivash_HQ-0c1118?style=flat-square&logo=discord&logoColor=818cf8)](https://discord.gg/YxFRuEPSxZ)
 [![YouTube](https://img.shields.io/badge/YouTube-0c1118?style=flat-square&logo=youtube&logoColor=f87171)](https://www.youtube.com/@Korivash)
 [![Twitch](https://img.shields.io/badge/Twitch-0c1118?style=flat-square&logo=twitch&logoColor=a78bfa)](https://twitch.tv/korivash)
-[![X](https://img.shields.io/badge/@real__korivash-0c1118?style=flat-square&logo=x&logoColor=e6edf3)](https://x.com/real_korivash)
+[![X](https://img.shields.io/badge/@Korivash-0c1118?style=flat-square&logo=x&logoColor=e6edf3)](https://x.com/Korivash)
 [![Spotify](https://img.shields.io/badge/Spotify-0c1118?style=flat-square&logo=spotify&logoColor=1db954)](https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ)
 <img src="https://komarev.com/ghpvc/?username=Korivash&color=0c1118&style=flat-square&label=views" alt="Profile views" />
 
