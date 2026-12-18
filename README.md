@@ -29,7 +29,7 @@
 <a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
 <a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
-<a href="https://store.steampowered.com/app/5450190/"><img src="https://korivash.com/readme/rhythm.svg?v=2" width="49%" alt="Miko Rhythm on Steam: 56 songs, 224 charts and 40 achievements" /></a>
+<a href="https://store.steampowered.com/app/5450190/"><img src="https://korivash.com/readme/rhythm.svg?v=3" width="49%" alt="Miko Rhythm on Steam: 59 songs, 236 charts, 40 achievements and the current version" /></a>
 <a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg?v=2" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
@@ -95,11 +95,12 @@ export function normalizeSearch(raw, options) {
 
 ### 🎮 Miko Rhythm · four-lane rhythm game on Steam
 
-<a href="https://store.steampowered.com/app/5450190/"><img src="assets/miko-rhythm-gameplay.webp" width="42%" align="right" alt="Miko Rhythm gameplay: the 3D note highway mid-combo" /></a>
+<a href="https://store.steampowered.com/app/5450190/"><img src="assets/miko-rhythm-gameplay.webp" width="42%" align="right" alt="Miko Rhythm 1.1 gameplay: the new 3D Miko dancing on her podium beside the neon note highway mid-combo" /></a>
 
-**Electron + Three.js, 56 songs, 224 charts.** [**On Steam**](https://store.steampowered.com/app/5450190/)
+**Electron + Three.js, 59 songs, 236 charts, version 1.1.** [**On Steam**](https://store.steampowered.com/app/5450190/)
 
 - **Charts from audio.** Beat tracking turns each song into four difficulty charts. A timing gate rejects any chart whose notes drift more than 15 ms off the beat grid.
+- **Miko on stage.** KittyVenom's 3D Miko dances on her podium beside the highway, in 13 outfits you unlock by playing.
 - **Feel.** Audio latency calibration and Auto-Sync, keyboard, controller or dance pad, Practice Mode, a Daily Challenge and a built-in chart editor.
 - **Steamworks.** 40 achievements and Cloud saves. Every build gets headless render checks before it goes to the Steam beta branch.
 
