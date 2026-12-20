@@ -16,7 +16,7 @@
 
 ## `$ status --live`
 
-<sub>Every 10 minutes, a zero-dependency Node script on my VPS pulls data from my bot clusters, uptime monitors, game sites, CurseForge, GitHub and Spotify. It renders these SVGs and swaps them in atomically. If a source goes down, its card keeps the last good values.</sub>
+<sub>Custom made by us. Updates every 10 minutes.</sub>
 
 <div align="center">
 
