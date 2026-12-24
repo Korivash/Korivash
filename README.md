@@ -27,8 +27,8 @@
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=2" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
 <a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
 
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=3" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
-<a href="#-games-i-host"><img src="https://korivash.com/readme/games.svg?v=4" width="49%" alt="Games I host: BLACKVANE, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=4" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
+<a href="#-games-i-host"><img src="https://korivash.com/readme/games.svg?v=5" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
 
 <a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
 <a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
@@ -42,11 +42,12 @@
 
 ### 🌐 Games I host
 
-I serve all four browser games from the same VPS.
+I serve all five browser games from the same VPS.
 
 | Play in your browser | About the game |
 |---|---|
 | [**BLACKVANE**](https://blackvanestudio.com/blackvane/) | A fast boss fighter on an arena that breaks under you. Five heroes, six bosses and 50 Waves. Fight alone, online with friends or teammates the game plays, or one against one in a duel. Built with Three.js. Runs on a computer or a phone, with controller support. [Pictures and news](https://github.com/Korivash/blackvane-game) |
+| [**Storm Skimmer**](https://korivash.com/stormskimmer/) | An arcade racer: take a hydroplane through a flooded city, alone or online. Runs on a computer or a phone. |
 | [**Ridge of Fate**](https://play.ridgeoffate.com) | An Unreal Engine action game with mechs and dragons, running on WebGPU. The public playtest is live for PC browsers, with a solo campaign and online PvP. Our Discord community has its own bot, **ION**. |
 | [**Kitty's Beachball Fantasy**](https://kittysbeachballfantasy.com) | A pixel-art beach brawler I built with KittyVenom. |
 | [**SUGARGRAVE**](https://game.cutecatgirl.com) | KittyVenom's cute 3D action game: a cat girl with a pink magic sword. Hosted on my VPS. |
