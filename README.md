@@ -28,12 +28,12 @@
 <a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
 
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=4" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
-<a href="#-games-i-host"><img src="https://korivash.com/readme/games.svg?v=5" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
+<a href="#-games-i-host"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
 
 <a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
 <a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
-<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=1" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
+<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=2" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
 <a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg?v=2" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
