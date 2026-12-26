@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://korivash.com"><img src="assets/korivash-banner.jpg" width="100%" alt="Korivash" /></a>
+<a href="https://blackvanestudio.com/"><img src="assets/korivash-banner.jpg" width="100%" alt="Korivash" /></a>
 
-<a href="https://korivash.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Miko+Radio+on+%7E20%2C000+Discord+servers;BLACKVANE%3A+boss+fights+on+breaking+ice;10+WoW+addons+on+CurseForge;I+host+browser+games+like+Ridge+of+Fate;Korivash+Station%2C+my+AI+agent+crew;I+self-host+on+one+Windows+VPS" alt="Miko Radio on ~20,000 Discord servers. BLACKVANE: boss fights on breaking ice. 10 WoW addons on CurseForge. I host browser games like Ridge of Fate. Korivash Station, my AI agent crew. I self-host on one Windows VPS." /></a>
+<a href="https://blackvanestudio.com/blackvane/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=I+make+games+for+the+browser;BLACKVANE%3A+boss+fights+on+breaking+ice;One+half+of+Blackvane+Studio;Miko+Radio+on+%7E20%2C000+Discord+servers;WoW+addons+on+CurseForge" alt="I make games for the browser. BLACKVANE: boss fights on breaking ice. One half of Blackvane Studio. Miko Radio on ~20,000 Discord servers. WoW addons on CurseForge." /></a>
 
 [![korivash.com](https://img.shields.io/badge/korivash.com-0c1118?style=flat-square&logo=googlechrome&logoColor=38bdf8)](https://korivash.com)
 [![Discord](https://img.shields.io/badge/Korivash_HQ-0c1118?style=flat-square&logo=discord&logoColor=818cf8)](https://discord.gg/YxFRuEPSxZ)
@@ -14,148 +14,90 @@
 
 <a href="https://blackvanestudio.com/blackvane/"><img src="assets/blackvane-heroes.jpg" width="100%" alt="The five heroes of BLACKVANE on a frozen lake at night: Sukotii, Vesper, Blackrose, Korivash and Reverie" /></a>
 
-**BLACKVANE** · fast boss fights on ice that keeps breaking. [**Play it in your browser**](https://blackvanestudio.com/blackvane/) · [Pictures and news](https://github.com/Korivash/blackvane-game)
+### [Play BLACKVANE in your browser](https://blackvanestudio.com/blackvane/)
+
+[Pictures and news](https://github.com/Korivash/blackvane-game) · [Blackvane Studio](https://blackvanestudio.com/)
 
 </div>
 
-## `$ status --live`
+## Hi, I'm Korivash
 
-<sub>Custom made by us. Updates every 10 minutes.</sub>
+I make games, and the servers they run on. **BLACKVANE** is the one I give most of my days to. I make it with **KittyVenom** at our small studio, **Blackvane Studio**.
+
+## BLACKVANE
+
+Fast boss fights on ground that breaks under your feet. Read the enemy, not the floor: gold can be parried, red must be dodged.
+
+- **The Road:** six bosses in one run, with the ground changing between them
+- **50 Waves**, alone or as a team, on two maps
+- **Together:** two to four heroes online. If seats are empty, the game sends teammates
+- **Duel:** one against one, with a friend or whoever is around
+- **Five heroes**, two of them with a second form
+- A computer, a phone or a controller. Nothing to install
+
+A city, dungeons and new armor are being built.
+
+Made with Three.js and plain JavaScript. The rules run apart from the picture, 120 steps a second, so whole fights can be tested without a screen and played on the server.
+
+## Live right now
+
+<sub>These cards are made by us and update every 10 minutes.</sub>
 
 <div align="center">
+
+<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=2" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
+<a href="#more-games"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
 
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=2" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
 <a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
 
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=4" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
-<a href="#-games-i-host"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
-
-<a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
 <a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
-<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=2" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
+<a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
 <a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg?v=2" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
 
-## `$ ls ~/systems`
+## More games
 
-### 🌐 Games I host
-
-I serve all five browser games from the same VPS.
-
-| Play in your browser | About the game |
+| | |
 |---|---|
-| [**BLACKVANE**](https://blackvanestudio.com/blackvane/) | A fast boss fighter on an arena that breaks under you. Five heroes, six bosses and 50 Waves. Fight alone, online with friends or teammates the game plays, or one against one in a duel. Built with Three.js. Runs on a computer or a phone, with controller support. [Pictures and news](https://github.com/Korivash/blackvane-game) |
-| [**Storm Skimmer**](https://korivash.com/stormskimmer/) | An arcade racer: take a hydroplane through a flooded city, alone or online. Runs on a computer or a phone. |
-| [**Ridge of Fate**](https://play.ridgeoffate.com) | An Unreal Engine action game with mechs and dragons, running on WebGPU. The public playtest is live for PC browsers, with a solo campaign and online PvP. Our Discord community has its own bot, **ION**. |
-| [**Kitty's Beachball Fantasy**](https://kittysbeachballfantasy.com) | A pixel-art beach brawler I built with KittyVenom. |
-| [**SUGARGRAVE**](https://game.cutecatgirl.com) | KittyVenom's cute 3D action game: a cat girl with a pink magic sword. Hosted on my VPS. |
+| [**Storm Skimmer**](https://korivash.com/stormskimmer/) | Race a hydroplane through a flooded city, alone or online |
+| [**Ridge of Fate**](https://play.ridgeoffate.com) | An Unreal Engine action game with mechs and dragons, running on WebGPU |
+| [**SUGARGRAVE**](https://game.cutecatgirl.com) | KittyVenom's cute 3D action game: a cat girl with a pink magic sword |
+| [**Kitty's Beachball Fantasy**](https://kittysbeachballfantasy.com) | A beach brawler I built with KittyVenom |
+| [**Miko Rhythm**](https://store.steampowered.com/app/5450190/) | A four-lane rhythm game for Windows, on Steam |
 
-### 🎧 Miko Radio · distributed Discord music bot
+## Other things I look after
 
-**~20,000 servers · 4 shard clusters · 24 shards · 1M+ users.** Free to use. Premium lifts limits. [mikoradio.com](https://www.mikoradio.com/) · [status](https://mikoradio.com/status) · [add to Discord](https://discord.com/application-directory/1176036435523022969)
-
-- **Audio stack.** I wrote `@mikoradio/miko`, a TypeScript client for Lavalink v4 over REST and WebSockets. It manages queues, filters and voice state per guild, starts modules in dependency order and routes guilds to clusters by Discord snowflake.
-- **Sharded runtime.** Each cluster sends a heartbeat with its guild count, active players, heap usage and memory level. The health endpoint combines those reports for the public status page.
-- **Data.** MariaDB holds 1.4M+ rows across playlists, premium, per-server settings and Last.fm scrobbling. Miko has played 3.8M+ tracks.
+| | |
+|---|---|
+| [**Miko Radio**](https://www.mikoradio.com/) | A Discord music bot on ~20,000 servers: 4 clusters, 24 shards, my own TypeScript client for Lavalink v4. [Status](https://mikoradio.com/status) · [Add to Discord](https://discord.com/application-directory/1176036435523022969) |
+| [**WoW addons**](https://korivash.com/addons/) | Lua, on CurseForge. [Keystone Monitor](https://github.com/Korivash/KeystoneMonitor), [AltoLite](https://github.com/Korivash/Altolite), [Housing Completed](https://github.com/Korivash/HousingCompleted) and more |
+| [**Agent Console**](https://github.com/Korivash/agent-console-public) | A Windows app to run a team of coding agents side by side |
+| [**RouteTimecard**](https://routetimecard.com/) | Route days, pay and invoices for lawn care crews. Private beta |
+| **Small tools** | [FiveM error logs](https://github.com/Korivash/FiveM-Error-Logs), [MySQL autobackup](https://github.com/Korivash/mySQL-Autobackup-script), [AutoGitPull](https://github.com/Korivash/AutoGitPull) |
 
 <details>
-<summary><b>Example: the search normalizer</b> (Lavalink load responses in, typed results out)</summary>
+<summary><b>How it all runs</b></summary>
 
-```js
-/** Reject load errors; discard malformed entries without manufacturing unplayable tracks. */
-export function normalizeSearch(raw, options) {
-  if (!record(raw)) throw new Error("Invalid Lavalink load response.");
-  const type = String(raw.loadType ?? "empty").toLowerCase();
-  const data = raw.data;
-  if (type === "error" || type === "load_failed") {
-    const message = record(data) && typeof data.message === "string" ? data.message : "Lavalink track loading failed.";
-    throw new Error(message.slice(0, 300));
-  }
-  if (type === "playlist" && record(data)) {
-    return {
-      type: MikoSearchResultType.PLAYLIST,
-      playlistName: record(data.info) && typeof data.info.name === "string" ? data.info.name : undefined,
-      tracks: (Array.isArray(data.tracks) ? data.tracks : []).filter(track).map(v => createMikoTrack(v, options.requester)),
-    };
-  }
-  if (type === "track" && track(data))
-    return { type: MikoSearchResultType.TRACK, tracks: [createMikoTrack(data, options.requester)] };
-  return { type: MikoSearchResultType.SEARCH, tracks: type === "search" && Array.isArray(data) ? data.filter(track).map(v => createMikoTrack(v, options.requester)) : [] };
-}
-```
-
-</details>
-
-### ⚔️ World of Warcraft addons · Lua
-
-**10 addons published on CurseForge, 17K+ downloads.** [Keystone Monitor](https://github.com/Korivash/KeystoneMonitor) is the flagship (Mythic+ keys for the whole party). The rest target **WoW Forever**: Dungeon Ledger, Legacy Tracker, AltoLite, Aggro Watch, Bindsafe, Ding Dash, Forever Party Board, Forever Haggle and Trade Bouncer (an RMT spam filter for trade chat). Guides at [korivash.com/addons](https://korivash.com/addons/).
-
-- **Built against the real API.** A sparse clone of Blizzard's UI source for the Forever branch is the reference. A custom checker validates every `C_` namespace call in my addons against the Forever API docs before a build ships, next to a luacheck pass.
-- **Release pipeline.** One script packages the zip (TOC per flavor, license, changelog), uploads it through the CurseForge API with the right game versions, then a Discord bot posts the release notes. A download monitor polls every 15 minutes and feeds the card above.
-
-### 🛰️ Korivash Station · AI agent crew
-
-Claude plans, reviews and deploys. Codex builds and reviews. Gemini handles research and art. Each agent has a `soul.md` (who it is), `memory.md` (what it learned), `task.md` (what it is doing) and `permissions.md` (what it may touch).
-
-I talk to the crew from my phone through a Discord relay. In my private web hub, each agent walks through a pixel-art town to the building for its current job. [Public agent console](https://github.com/Korivash/agent-console-public)
-
-### 🧰 More
-
-| | Project | Notes |
-|---|---|---|
-| 🗺️ | **RouteTimecard** | Route and timecard app for lawn-care crews: route days, pay periods, invoices, QuickBooks export, offline route mode. Node + MariaDB, 130+ test files. Private beta at [routetimecard.com](https://routetimecard.com/) |
-| 🎵 | **Miko Rhythm** | A four-lane rhythm game for Windows, [on Steam](https://store.steampowered.com/app/5450190/) |
-| 🧱 | **Game server tooling** | [FiveM error logs](https://github.com/Korivash/FiveM-Error-Logs), [MySQL autobackup](https://github.com/Korivash/mySQL-Autobackup-script), [AutoGitPull](https://github.com/Korivash/AutoGitPull), Palworld DDoS monitoring and Discord bridges |
-
-## `$ cat infra.md`
+One Windows server does everything: IIS in front, Node programs behind it, MariaDB for the data, and Cloudflare in front of all of it.
 
 ```mermaid
 flowchart LR
-    CF["Cloudflare<br/>DNS + TLS"] --> IIS["IIS + ARR<br/>reverse proxy"]
+    CF["Cloudflare"] --> IIS["IIS<br/>reverse proxy"]
+    IIS --> Games["Browser games<br/>pages + match servers"]
     IIS --> Web["Websites + APIs<br/>Node / Next.js"]
-    IIS --> Hub["Agent hub<br/>owner-only"]
-    subgraph VPS["One Windows Server VPS"]
-        IIS
-        Web
-        Hub
-        PM2["pm2: 40+ processes<br/>bots, APIs, watchers, crons"]
-        DB[("MariaDB")]
-        Agents["Agent crew<br/>Claude · Codex · Gemini"]
-    end
-    PM2 --> Miko["Miko Radio<br/>4 shard clusters · 24 shards"]
-    Miko <--> LL["Lavalink node"]
-    Web --> DB
+    Web --> DB[("MariaDB")]
+    PM2["pm2<br/>bots, servers, watchers"] --> Miko["Miko Radio<br/>4 clusters · 24 shards"]
+    Miko <--> LL["Lavalink"]
     Miko --> DB
-    Agents -->|build, test, deploy| PM2
-    PM2 -->|alerts| Discord(["Discord"])
-```
-
-<details>
-<summary><b>Example: how the live cards stay up when a source fails</b></summary>
-
-```js
-/** Fetch with cache fallback. Returns { data, fromCache, error } */
-async function source(name, cache, fn) {
-  try {
-    const data = await fn();
-    cache[name] = { at: new Date().toISOString(), data };
-    return { data, fromCache: false };
-  } catch (err) {
-    const cached = cache[name]?.data;
-    return { data: cached ?? null, fromCache: !!cached, error: err.message };
-  }
-}
-
-// atomic swap so the web server never serves a half-written file
-await fs.writeFile(tmp, svg, 'utf8');
-await fs.rename(tmp, path.join(OUT, name));
 ```
 
 </details>
 
-## `$ stack`
+## What I work with
 
 <div align="center">
 
@@ -163,28 +105,17 @@ await fs.rename(tmp, path.join(OUT, name));
 
 </div>
 
-| Area | Tools |
-|---|---|
-| **Bots** | TypeScript, Discord.js, Lavalink v4, sharding + clusters, MariaDB, Redis |
-| **Web** | Node.js, Express, Next.js, React, Stripe, IIS + ARR, Cloudflare |
-| **Games** | Unreal Engine, WebGPU, Three.js, Electron, Steamworks, beat tracking, Web Audio |
-| **Addons** | Lua, Blizzard UI source, luacheck, CurseForge API |
-| **Ops** | Windows Server, pm2, scheduled tasks, Playwright visual checks, ffmpeg |
-| **AI crew** | Claude Code, Codex, Gemini CLI, shared memory files, permission scopes |
-
-## `$ git log --oneline --reverse`
+## The long way here
 
 ```text
 2016  first line of code: tools for my own gaming communities
-2020  FiveM servers: error logging, auto-updaters, backups, Discord webhooks
-2022  all-in on TypeScript + Discord.js: sharded bots, dashboards, Twitch EventSub
-2023  Miko Radio launches: Lavalink voice cluster, web dashboard, 24/7 radio
-2024  Miko passes 10K servers, public status page, premium tiers
-2025  AI in the build loop, first game projects
-2026  own Lavalink client, ~20K servers, 10 WoW addons, AI crew on the VPS, BLACKVANE in the browser
+2020  FiveM servers: error logs, backups, Discord webhooks
+2022  all in on TypeScript and Discord bots
+2023  Miko Radio launches
+2024  Miko passes 10K servers
+2025  first game projects
+2026  WoW addons, Miko Rhythm on Steam, and BLACKVANE
 ```
-
-## `$ gh stats`
 
 <div align="center">
 
@@ -202,6 +133,6 @@ await fs.rename(tmp, path.join(OUT, name));
 
 <div align="center">
 
-<sub>I run my bots, sites and browser games on one VPS. You can help cover the bill on [Ko-fi](https://ko-fi.com/korivash) or [korivash.com/donate](https://korivash.com/donate).</sub>
+<sub>The games and bots run on one server that we pay for ourselves. If you like what we make, you can help on [Ko-fi](https://ko-fi.com/korivash) or [korivash.com/donate](https://korivash.com/donate).</sub>
 
 </div>
