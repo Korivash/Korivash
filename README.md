@@ -14,7 +14,7 @@
 
 <a href="https://blackvanestudio.com/blackvane/"><img src="assets/blackvane-heroes.jpg" width="100%" alt="The five heroes of BLACKVANE on a frozen lake at night: Sukotii, Vesper, Blackrose, Korivash and Reverie" /></a>
 
-### [Play BLACKVANE in your browser](https://blackvanestudio.com/blackvane/)
+### [Join our Discord to play BLACKVANE free in your browser](https://discord.gg/YxFRuEPSxZ)
 
 [Pictures and news](https://github.com/Korivash/blackvane-game) · [Blackvane Studio](https://blackvanestudio.com/)
 
@@ -22,7 +22,7 @@
 
 ## Hi, I'm Korivash
 
-I make games, and the servers they run on. **BLACKVANE** is the one I give most of my days to. I make it with **KittyVenom** at our small studio, **Blackvane Studio**.
+I make games, Discord bots and WoW addons. **BLACKVANE** is the one I give most of my days to. I make it with **KittyVenom** at our small studio, **Blackvane Studio**.
 
 ## BLACKVANE
 
@@ -35,7 +35,9 @@ Fast boss fights on ground that breaks under your feet. Read the enemy, not the 
 - **Five heroes**, two of them with a second form
 - A computer, a phone or a controller. Nothing to install
 
-A city, dungeons and new armor are being built.
+To play, join [our Discord](https://discord.gg/YxFRuEPSxZ) and log in with it. It is free.
+
+The first dungeon is in. A city, more dungeons and new armor are being built.
 
 Made with Three.js and plain JavaScript. The rules run apart from the picture, 120 steps a second, so whole fights can be tested without a screen and played on the server.
 
@@ -46,7 +48,7 @@ Made with Three.js and plain JavaScript. The rules run apart from the picture, 1
 <div align="center">
 
 <a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=2" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
-<a href="#more-games"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="Games I host: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
+<a href="#more-games"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="My games: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
 
 <a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=2" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
 <a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
@@ -55,7 +57,6 @@ Made with Three.js and plain JavaScript. The rules run apart from the picture, 1
 <a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
 <a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
-<a href="https://github.com/Korivash/agent-console-public"><img src="https://korivash.com/readme/crew.svg?v=2" width="49%" alt="Korivash Station: AI agent crew, VPS uptime and running apps" /></a>
 
 </div>
 
@@ -79,24 +80,6 @@ Made with Three.js and plain JavaScript. The rules run apart from the picture, 1
 | [**Agent Console**](https://github.com/Korivash/agent-console-public) | A Windows app to run a team of coding agents side by side |
 | [**RouteTimecard**](https://routetimecard.com/) | Route days, pay and invoices for lawn care crews. Private beta |
 | **Small tools** | [FiveM error logs](https://github.com/Korivash/FiveM-Error-Logs), [MySQL autobackup](https://github.com/Korivash/mySQL-Autobackup-script), [AutoGitPull](https://github.com/Korivash/AutoGitPull) |
-
-<details>
-<summary><b>How it all runs</b></summary>
-
-One Windows server does everything: IIS in front, Node programs behind it, MariaDB for the data, and Cloudflare in front of all of it.
-
-```mermaid
-flowchart LR
-    CF["Cloudflare"] --> IIS["IIS<br/>reverse proxy"]
-    IIS --> Games["Browser games<br/>pages + match servers"]
-    IIS --> Web["Websites + APIs<br/>Node / Next.js"]
-    Web --> DB[("MariaDB")]
-    PM2["pm2<br/>bots, servers, watchers"] --> Miko["Miko Radio<br/>4 clusters · 24 shards"]
-    Miko <--> LL["Lavalink"]
-    Miko --> DB
-```
-
-</details>
 
 ## What I work with
 
@@ -134,6 +117,6 @@ flowchart LR
 
 <div align="center">
 
-<sub>The games and bots run on one server that we pay for ourselves. If you like what we make, you can help on [Ko-fi](https://ko-fi.com/korivash) or [korivash.com/donate](https://korivash.com/donate).</sub>
+<sub>We make all of this in our free time and pay for it ourselves. If you like it, you can help on [Ko-fi](https://ko-fi.com/korivash) or [korivash.com/donate](https://korivash.com/donate).</sub>
 
 </div>
