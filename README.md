@@ -47,16 +47,14 @@ Made with Three.js and plain JavaScript. The rules run apart from the picture, 1
 
 <div align="center">
 
-<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=2" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
-<a href="#more-games"><img src="https://korivash.com/readme/games.svg?v=6" width="49%" alt="My games: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
+<a href="https://blackvanestudio.com/blackvane/"><img src="https://korivash.com/readme/blackvane.svg?v=9" width="49%" alt="BLACKVANE, a boss fighter for the browser: 5 heroes, 6 bosses, 50 waves and the current version" /></a>
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=9" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
 
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/miko-live.svg?v=2" width="49%" alt="Miko Radio live: servers, healthy shard clusters, listeners right now, bot uptime and 30-day uptime" /></a>
-<a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=2" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
+<a href="https://open.spotify.com/artist/48u3iyT7qntFQvwEqBvjBQ"><img src="https://korivash.com/readme/now-playing.svg?v=9" width="49%" alt="Spotify: what I am listening to right now, or the last track played" /></a>
+<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=9" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
 
-<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=4" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
-<a href="https://korivash.com/addons/"><img src="https://korivash.com/readme/addons.svg?v=2" width="49%" alt="WoW addons: lifetime CurseForge downloads and the top five addons" /></a>
-
-<a href="https://github.com/Korivash?tab=repositories"><img src="https://korivash.com/readme/github-pulse.svg?v=2" width="49%" alt="GitHub pulse: public repos, stars, forks, followers, latest push and languages" /></a>
+<a href="#more-games"><img src="https://korivash.com/readme/games.svg?v=9" width="49%" alt="My games: BLACKVANE, Storm Skimmer, Ridge of Fate, Kitty's Beachball Fantasy and SUGARGRAVE, with live status" /></a>
+<a href="https://mikoradio.com/status"><img src="https://korivash.com/readme/status-grid.svg?v=9" width="49%" alt="Project status: services, hosted games and Miko Radio monitors" /></a>
 
 </div>
 
