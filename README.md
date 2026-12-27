@@ -74,7 +74,7 @@ Made with Three.js and plain JavaScript. The rules run apart from the picture, 1
 |---|---|
 | [**Miko Radio**](https://www.mikoradio.com/) | A Discord music bot on ~20,000 servers: 4 clusters, 24 shards, my own TypeScript client for Lavalink v4. [Status](https://mikoradio.com/status) · [Add to Discord](https://discord.com/application-directory/1176036435523022969) |
 | [**Miko Toolkit**](https://github.com/Korivash/miko-toolkit) | New and open source: a Lavalink v4 client for Discord music bots that keeps the song going when a server dies |
-| [**WoW addons**](https://korivash.com/addons/) | Lua, on CurseForge. [Keystone Monitor](https://github.com/Korivash/KeystoneMonitor), [AltoLite](https://github.com/Korivash/Altolite), [Housing Completed](https://github.com/Korivash/HousingCompleted) and more |
+| [**WoW addons**](https://korivash.com/addons/) | Lua, on CurseForge. [Keystone Monitor](https://github.com/Korivash/KeystoneMonitor), [AltoLite](https://github.com/Korivash/Altolite) and more |
 | [**Agent Console**](https://github.com/Korivash/agent-console-public) | A Windows app to run a team of coding agents side by side |
 | [**RouteTimecard**](https://routetimecard.com/) | Route days, pay and invoices for lawn care crews. Private beta |
 | **Small tools** | [FiveM error logs](https://github.com/Korivash/FiveM-Error-Logs), [MySQL autobackup](https://github.com/Korivash/mySQL-Autobackup-script), [AutoGitPull](https://github.com/Korivash/AutoGitPull) |
